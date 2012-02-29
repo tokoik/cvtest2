@@ -23,8 +23,6 @@
 		7D19E5C713F25F4000D6F228 /* gg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = gg.h; sourceTree = "<group>"; };
 		7D19E5C813F25F4000D6F228 /* matrix.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = matrix.cpp; sourceTree = "<group>"; };
 		7D19E5C913F25F4000D6F228 /* matrix.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = matrix.h; sourceTree = "<group>"; };
-		7D19E60B13F260FC00D6F228 /* libopencv_core.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_core.dylib; path = /usr/local/lib/libopencv_core.dylib; sourceTree = "<absolute>"; };
-		7D19E60D13F2610600D6F228 /* libopencv_highgui.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_highgui.dylib; path = /usr/local/lib/libopencv_highgui.dylib; sourceTree = "<absolute>"; };
 		7D19E63F13F2622E00D6F228 /* simple.frag */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.glsl; path = simple.frag; sourceTree = "<group>"; };
 		7D19E64013F2622E00D6F228 /* simple.vert */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.glsl; path = simple.vert; sourceTree = "<group>"; };
 		7D1E90EE1123E36C005E6C75 /* cvtest2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cvtest2.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -50,8 +48,6 @@
 		7D1E90D81123E2F7005E6C75 = {
 			isa = PBXGroup;
 			children = (
-				7DC8A83814FE5CA0008B1660 /* libopencv_highgui.dylib */,
-				7DC8A83614FE5C98008B1660 /* libopencv_core.dylib */,
 				7D19E5A513F25D4B00D6F228 /* main.cpp */,
 				7D19E5C713F25F4000D6F228 /* gg.h */,
 				7D19E5C613F25F4000D6F228 /* gg.cpp */,
@@ -59,9 +55,9 @@
 				7D19E5C813F25F4000D6F228 /* matrix.cpp */,
 				7D19E63F13F2622E00D6F228 /* simple.frag */,
 				7D19E64013F2622E00D6F228 /* simple.vert */,
-				7D19E60B13F260FC00D6F228 /* libopencv_core.dylib */,
-				7D19E60D13F2610600D6F228 /* libopencv_highgui.dylib */,
 				7D1E90EF1123E36C005E6C75 /* Products */,
+				7DC8A83814FE5CA0008B1660 /* libopencv_highgui.dylib */,
+				7DC8A83614FE5C98008B1660 /* libopencv_core.dylib */,
 				7D1E90F11123E36C005E6C75 /* Info.plist */,
 				7D7AF85E1222C8CC003A0434 /* opengl.icns */,
 			);
