@@ -13,8 +13,8 @@ cvtest2
 build/
 *.xcodeproj/*
 !project.pbxproj
-*.xcuserdatad
-DerivedData
+*.xcuserdatad/
+DerivedData/
 #
 # for Windows
 #
