@@ -12,9 +12,9 @@
 		7D19E5CB13F25F4000D6F228 /* matrix.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D19E5C813F25F4000D6F228 /* matrix.cpp */; };
 		7D19E64413F2624900D6F228 /* simple.frag in Resources */ = {isa = PBXBuildFile; fileRef = 7D19E63F13F2622E00D6F228 /* simple.frag */; };
 		7D19E64513F2624900D6F228 /* simple.vert in Resources */ = {isa = PBXBuildFile; fileRef = 7D19E64013F2622E00D6F228 /* simple.vert */; };
+		7D47AD09151EC35F00F9A12B /* libopencv_core.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D47AD08151EC35F00F9A12B /* libopencv_core.dylib */; };
+		7D47AD0B151EC36700F9A12B /* libopencv_highgui.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D47AD0A151EC36700F9A12B /* libopencv_highgui.dylib */; };
 		7D7AF85F1222C8CC003A0434 /* opengl.icns in Resources */ = {isa = PBXBuildFile; fileRef = 7D7AF85E1222C8CC003A0434 /* opengl.icns */; };
-		7DC8A83714FE5C98008B1660 /* libopencv_core.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DC8A83614FE5C98008B1660 /* libopencv_core.dylib */; };
-		7DC8A83914FE5CA0008B1660 /* libopencv_highgui.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DC8A83814FE5CA0008B1660 /* libopencv_highgui.dylib */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,9 +27,9 @@
 		7D19E64013F2622E00D6F228 /* simple.vert */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.glsl; path = simple.vert; sourceTree = "<group>"; };
 		7D1E90EE1123E36C005E6C75 /* cvtest2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cvtest2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7D1E90F11123E36C005E6C75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D47AD08151EC35F00F9A12B /* libopencv_core.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_core.dylib; path = ../../../../../usr/local/lib/libopencv_core.dylib; sourceTree = "<group>"; };
+		7D47AD0A151EC36700F9A12B /* libopencv_highgui.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_highgui.dylib; path = ../../../../../usr/local/lib/libopencv_highgui.dylib; sourceTree = "<group>"; };
 		7D7AF85E1222C8CC003A0434 /* opengl.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = opengl.icns; sourceTree = "<group>"; };
-		7DC8A83614FE5C98008B1660 /* libopencv_core.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_core.dylib; path = ../../../../../opt/local/lib/libopencv_core.dylib; sourceTree = "<group>"; };
-		7DC8A83814FE5CA0008B1660 /* libopencv_highgui.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libopencv_highgui.dylib; path = ../../../../../opt/local/lib/libopencv_highgui.dylib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,8 +37,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7DC8A83714FE5C98008B1660 /* libopencv_core.dylib in Frameworks */,
-				7DC8A83914FE5CA0008B1660 /* libopencv_highgui.dylib in Frameworks */,
+				7D47AD09151EC35F00F9A12B /* libopencv_core.dylib in Frameworks */,
+				7D47AD0B151EC36700F9A12B /* libopencv_highgui.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -56,8 +56,8 @@
 				7D19E63F13F2622E00D6F228 /* simple.frag */,
 				7D19E64013F2622E00D6F228 /* simple.vert */,
 				7D1E90EF1123E36C005E6C75 /* Products */,
-				7DC8A83814FE5CA0008B1660 /* libopencv_highgui.dylib */,
-				7DC8A83614FE5C98008B1660 /* libopencv_core.dylib */,
+				7D47AD0A151EC36700F9A12B /* libopencv_highgui.dylib */,
+				7D47AD08151EC35F00F9A12B /* libopencv_core.dylib */,
 				7D1E90F11123E36C005E6C75 /* Info.plist */,
 				7D7AF85E1222C8CC003A0434 /* opengl.icns */,
 			);
@@ -172,10 +172,10 @@
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "";
-				HEADER_SEARCH_PATHS = /opt/local/include;
+				HEADER_SEARCH_PATHS = "";
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = "$(HOME)/Applications";
-				LIBRARY_SEARCH_PATHS = /opt/local/lib;
+				LIBRARY_SEARCH_PATHS = "";
 				OTHER_LDFLAGS = (
 					"-framework",
 					GLUT,
@@ -195,10 +195,10 @@
 				GCC_MODEL_TUNING = G5;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "";
-				HEADER_SEARCH_PATHS = /opt/local/include;
+				HEADER_SEARCH_PATHS = "";
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = "$(HOME)/Applications";
-				LIBRARY_SEARCH_PATHS = /opt/local/lib;
+				LIBRARY_SEARCH_PATHS = "";
 				OTHER_LDFLAGS = (
 					"-framework",
 					GLUT,
