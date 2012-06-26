@@ -76,6 +76,8 @@ static void *getTexture(void *arg)
       pthread_mutex_unlock(&mutex);
     }
   }
+
+  return 0;
 }
 
 /*
