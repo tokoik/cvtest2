@@ -34,6 +34,7 @@ Thumbs.db
 *.vcproj.*.*.user
 *.sdf
 *.opensdf
+*.dep
 #
 # anothre stuff
 #
